@@ -1,0 +1,6 @@
+{
+  "name": "GPT SKYDIVE",
+  "description": "Advanced Android AI personal assistant with Voice/Text/Hybrid modes, real device actions, modular skills, universal AI drawing workspace, persistent memory, and BYOK encrypted API vault.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

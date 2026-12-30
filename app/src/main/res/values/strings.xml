@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">GPT SKYDIVE</string>
+    <string name="nav_sky">Sky</string>
+    <string name="nav_draw">Draw</string>
+    <string name="nav_skills">Skills</string>
+    <string name="nav_cursor">Cursor</string>
+    <string name="nav_keys">Keys</string>
+    <string name="nav_chats">Chats</string>
+
+    <string name="accessibility_service_label">GPT SKYDIVE Drawing Assistant</string>
+    <string name="accessibility_service_desc">Optional gesture playback so GPT SKYDIVE can draw confirmed strokes on a compatible foreground drawing app. Does not read screen text or passwords.</string>
+
+    <string name="cd_draw_canvas">Interactive AI drawing canvas</string>
+    <string name="cd_share_drawing">Share drawing to another app</string>
+    <string name="cd_undo_stroke">Undo last stroke</string>
+    <string name="cd_redo_stroke">Redo stroke</string>
+    <string name="cd_clear_canvas">Clear drawing canvas</string>
+
+    <string name="status_idle">Tap to talk</string>
+    <string name="status_listening">Listening…</string>
+    <string name="status_thinking">Thinking…</string>
+    <string name="status_speaking">Speaking…</string>
+    <string name="status_hands_free_on">Hands-free live</string>
+    <string name="status_hands_free_off">Push to talk</string>
+
+    <string name="mic_permission_title">Enable Voice Chat</string>
+    <string name="mic_permission_body">Grant microphone access to speak naturally with GPT SKYDIVE and hear spoken replies in real time.</string>
+    <string name="mic_permission_action">Allow Microphone</string>
+    <string name="mic_permission_denied">Microphone permission is off. You can still type in Text mode or grant access in settings.</string>
+
+    <string name="cd_voice_orb">Animated GPT SKYDIVE AI Core</string>
+    <string name="cd_mic_button">Start or stop voice conversation</string>
+    <string name="cd_hands_free">Toggle continuous hands-free voice chat</string>
+    <string name="cd_mute_tts">Mute or unmute spoken AI voice</string>
+    <string name="cd_type_message">Open text message input</string>
+    <string name="cd_new_chat">Start a new conversation</string>
+    <string name="cd_open_history">Open conversation history</string>
+    <string name="cd_open_settings">Open AI settings and keys</string>
+    <string name="cd_provider_chip">Active AI provider selector</string>
+    <string name="cd_cursor_preview">Interactive AI cursor test canvas</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_replay_voice">Speak message aloud</string>
+    <string name="cd_delete_item">Delete item</string>
+    <string name="cd_edit_item">Edit item</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_toggle_secret">Toggle API key visibility</string>
+</resources>
