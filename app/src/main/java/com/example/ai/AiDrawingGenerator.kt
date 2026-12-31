@@ -4,6 +4,7 @@ import android.util.Log
 import com.example.actions.AiDrawingResult
 import com.example.actions.DrawStroke
 import com.example.actions.NormalizedPoint
+import com.example.core.isFirebaseInitialized
 import com.example.data.AiProviderProfile
 import com.example.data.AiProviderType
 import com.google.firebase.Firebase
@@ -136,6 +137,12 @@ $instruction
     }
 
     private suspend fun generateWithFirebase(instruction: String): String {
+        if (!isFirebaseInitialized()) {
+            throw IllegalStateException(
+                "SkyDive Gemini isn't configured in this APK build (missing google-services.json). " +
+                    "Open Keys to select a provider with your own API key (Google Gemini (Key), OpenAI, Groq, OpenRouter, or Mistral)."
+            )
+        }
         val block: suspend (GenerativeModel) -> String = { model ->
             val buffer = StringBuilder()
             model.generateContentStream(instruction).collect { chunk ->

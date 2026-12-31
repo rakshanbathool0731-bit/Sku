@@ -1,6 +1,7 @@
 package com.example.ai
 
 import android.util.Log
+import com.example.core.isFirebaseInitialized
 import com.example.data.AiProviderProfile
 import com.example.data.AiProviderType
 import com.example.data.ChatMessage
@@ -245,6 +246,13 @@ class AiService {
         maxOutputTokens: Int,
         onChunk: (fullText: String, delta: String) -> Unit,
     ): String {
+        if (!isFirebaseInitialized()) {
+            throw IllegalStateException(
+                "SkyDive Gemini isn't configured in this APK build (missing google-services.json). " +
+                    "Open Keys to add your own API key (Google Gemini (Key), OpenAI, Groq, OpenRouter, or Mistral), " +
+                    "or add GOOGLE_SERVICES_JSON_BASE64 in GitHub Secrets and rebuild."
+            )
+        }
         val (primary, fallback) = getFirebaseModels(systemPrompt, temperature, maxOutputTokens)
         val sdkHistory: List<Content> = history.takeLast(18).map { msg ->
             content(role = if (msg.role == MessageRole.USER) "user" else "model") {
